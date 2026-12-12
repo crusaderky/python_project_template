@@ -224,7 +224,6 @@ python = "=3.14"
 
 [tool.pixi.feature.dist.dependencies]
 python-build = "*"
-# >=7 to validate metadata version 2.5 emitted by current hatchling
 twine = ">=7"
 
 [tool.pixi.feature.dist.tasks]
