@@ -224,7 +224,7 @@ python = "=3.14"
 
 [tool.pixi.feature.dist.dependencies]
 python-build = "*"
-twine = "*"
+twine = ">=7"
 
 [tool.pixi.feature.dist.tasks]
 dist-clear = { cmd = "rm -rf build dist" }
